@@ -1,0 +1,6 @@
+variety,prophet_mae,prophet_rmse,prophet_mape,hw_mae,hw_rmse,hw_mape,best_model
+Ambul,34.49,38.69,24.0,19.46,25.51,12.9,Holt-Winters
+Kolikuttu,130.82,133.37,41.7,36.82,41.47,12.2,Holt-Winters
+Seeni,23.88,24.76,19.1,7.87,8.42,6.4,Holt-Winters
+Anamalu,115.73,159.84,51.3,111.13,156.46,44.5,Holt-Winters
+Ambun,110.56,151.23,48.2,103.71,146.02,40.8,Holt-Winters
